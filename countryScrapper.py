@@ -98,4 +98,4 @@ if __name__ == "__main__":
     data = scrapeCountries(baseURL)
 
     # Optional: print total collected
-    print(f"\nTotal records collected: {len(data)}")
+    print(f"\nTotal records collected: {len(data)}") 

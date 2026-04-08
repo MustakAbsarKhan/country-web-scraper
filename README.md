@@ -36,7 +36,7 @@ The scraper collects country data and stores it in a structured Python list of d
 * BeautifulSoup (bs4)
 * lxml parser
 * numerize
-
+ 
 ---
 
 ## 📂 Project Structure
