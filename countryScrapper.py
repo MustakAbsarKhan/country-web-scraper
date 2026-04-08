@@ -1,4 +1,5 @@
 import requests
+import pandas as pd
 from bs4 import BeautifulSoup as bs4
 from numerize import numerize as num
 
@@ -73,10 +74,10 @@ def scrapeCountries(url):
 
         # Store data in dictionary
         data = {
-            "name": country_name,
-            "capital": country_capital,
-            "population": population_fmt,
-            "area_km2": area_fmt
+            "Name": country_name,
+            "Capital": country_capital,
+            "Population": population_fmt,
+            "Area_km²": area_fmt
         }
 
         results.append(data)
@@ -99,3 +100,7 @@ if __name__ == "__main__":
 
     # Optional: print total collected
     print(f"\nTotal records collected: {len(data)}") 
+
+    # Optional: save to CSV
+    df = pd.DataFrame(data)
+    df.to_csv("scraped_countries.csv", index=False, encoding='utf-8-sig')
